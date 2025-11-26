@@ -1,0 +1,7 @@
+python-dotenv
+crewai
+langchain-groq
+fastapi
+uvicorn
+crewai[tools]
+litellm
